@@ -24,3 +24,9 @@ A SaaS platform for service businesses to manage bookings, staff schedules, and 
 **Customers**
 - Prefer SMS reminders and transparent availability.
 - Distrust systems that feel unprofessional or insecure.
+
+### Affect the MVP
+- Flat Subscription Fee
+- Staff Roles/Permissions: Prevents junior staff from causing errors.
+- SMS Reminders
+- Real-Time Availability: Avoids double bookings.
