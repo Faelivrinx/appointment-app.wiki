@@ -31,4 +31,4 @@ A SaaS platform for service businesses to manage bookings, staff schedules, and 
 - SMS Reminders
 - Real-Time Availability: Avoids double bookings.
 
-See next [[Competitor-Analysis:-SaaS-Booking-Platform|Competitor Analysis]]
+See next [Competitor Analysis](https://github.com/Faelivrinx/appointment-app/wiki/Competitor-Analysis:-SaaS-Booking-Platform)
