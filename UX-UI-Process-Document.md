@@ -1,11 +1,26 @@
-## Project Overview
+# Project Overview
 A SaaS platform for service businesses to manage bookings, staff schedules, and customer interactions. The system prioritizes security, simplicity, and seamless integration with external websites.
 
-### Target Users
+**Target Users**
 - Business Owners/Admins (primary)
 - Staff Members (secondary)
 - Customers (tertiary)
 
-### Business Goals
+**Business Goals**
 - Reduce no-shows with automated reminders.
 - Simplify appointment management for small teams.
+
+## Phase 1: Emphatize 
+
+**Business Owners:**
+- Hate unpredictable costs (e.g., Booksy’s commission).
+- Need granular control over staff permissions.
+- Want automated reminders to reduce no-shows.
+
+**Staff:**
+- Desire mobile access and real-time schedule updates.
+- Need a way to communicate client preferences.
+
+**Customers:**
+- Prefer SMS reminders and transparent availability.
+- Distrust systems that feel unprofessional or insecure.
