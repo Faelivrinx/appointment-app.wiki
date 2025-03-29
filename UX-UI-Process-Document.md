@@ -30,3 +30,5 @@ A SaaS platform for service businesses to manage bookings, staff schedules, and 
 - Staff Roles/Permissions: Prevents junior staff from causing errors.
 - SMS Reminders
 - Real-Time Availability: Avoids double bookings.
+
+See next [[Competitor-Analysis:-SaaS-Booking-Platform|Competitor Analysis]]
