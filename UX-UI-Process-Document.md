@@ -12,15 +12,15 @@ A SaaS platform for service businesses to manage bookings, staff schedules, and 
 
 ## Phase 1: Emphatize 
 
-**Business Owners:**
-- Hate unpredictable costs (e.g., Booksy’s commission).
+**Business Owners**
+- Hate unpredictable costs
 - Need granular control over staff permissions.
 - Want automated reminders to reduce no-shows.
 
-**Staff:**
+**Staff**
 - Desire mobile access and real-time schedule updates.
 - Need a way to communicate client preferences.
 
-**Customers:**
+**Customers**
 - Prefer SMS reminders and transparent availability.
 - Distrust systems that feel unprofessional or insecure.
